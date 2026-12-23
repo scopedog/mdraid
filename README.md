@@ -19,7 +19,7 @@ override for raid6 syndrome (verified byte-identical against the
 in-tree implementation at module load time).
 
 For arbitrary k+m Reed-Solomon erasure coding (m > 2) — the layout
-needed for high-durability storage targets — see the companion repo
+needed for high-durability Lustre OSTs — see the companion repo
 [md-kmec](https://github.com/scopedog/md-kmec). md-kmec
 is *not* on-disk compatible with stock mdraid (it adds a new md
 personality, level=70) and consumes `isal_lib.ko` exported from
